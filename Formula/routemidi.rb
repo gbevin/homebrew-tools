@@ -1,8 +1,8 @@
 class Routemidi < Formula
   desc "Multi-platform command-line tool to route and transform MIDI messages"
   homepage "https://github.com/gbevin/RouteMIDI"
-  url "https://github.com/gbevin/RouteMIDI/archive/refs/tags/0.9.10.tar.gz"
-  sha256 "c01beb801acff833b48da308fe48d960dfde83f852df39b445e565a87407433a"
+  url "https://github.com/gbevin/RouteMIDI/archive/refs/tags/1.0.0.tar.gz"
+  sha256 "638fafcd99452f1b939eeb1ce21bd1e6acd1edd3f68335d4a8744a805edc9009"
 
   head "https://github.com/gbevin/RouteMIDI.git"
 
