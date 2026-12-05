@@ -1,8 +1,8 @@
 class Receivemidi < Formula
   desc "Multi-platform command-line tool to monitor and receive MIDI messages"
   homepage "https://github.com/gbevin/ReceiveMIDI"
-  url "https://github.com/gbevin/ReceiveMIDI/archive/refs/tags/1.6.2.tar.gz"
-  sha256 "d2717767f72b3ce543712b2d5f2c694a713fa91cd7b64e672a02be2119e7bfcf"
+  url "https://github.com/gbevin/ReceiveMIDI/archive/refs/tags/1.6.3.tar.gz"
+  sha256 "767d8369ca20236e13b685edbf53abfd439674c24258665e9e55c2b5c74e9ea1"
 
   head "https://github.com/gbevin/ReceiveMIDI.git"
 

@@ -1,6 +1,6 @@
 cask "showmidi" do
-  version "1.0.2"
-  sha256 "d5e17f0b7e3c1c1038d6bd0d67cf807fd7c60c20624c7dbda9062507f8dd4794"
+  version "1.0.3"
+  sha256 "06057c0389ad2075558adbeab4e7921259884d7f69e2c4e5880c3516120d9fdc"
 
   url "https://github.com/gbevin/ShowMIDI/releases/download/#{version}/ShowMIDI-macOS-#{version}.zip"
   name "ShowMIDI"

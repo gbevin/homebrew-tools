@@ -1,8 +1,8 @@
 class Sendmidi < Formula
   desc "Multi-platform command-line tool to send out MIDI messages"
   homepage "https://github.com/gbevin/SendMIDI"
-  url "https://github.com/gbevin/SendMIDI/archive/refs/tags/1.4.4.tar.gz"
-  sha256 "3c62c61aa0fd0084ffc4155e22bba598afe436e1a2e850aa0ed2eb603660b956"
+  url "https://github.com/gbevin/SendMIDI/archive/refs/tags/1.4.5.tar.gz"
+  sha256 "6b69643753e524d08e0d5916efc8801ecda0c103ca99abff3b71312b43e4cd58"
 
   head "https://github.com/gbevin/SendMIDI.git"
 
